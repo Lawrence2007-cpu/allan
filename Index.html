@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Graduação</title>
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="entrar.html">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #000000, #3112e4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 10px;
+        }
+
+        .convite {
+            background: white;
+            width: 100%;
+            max-width: 380px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efeito de partículas ou brilho */
+        .convite::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            animation: rotate 6s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg);}
+            to { transform: rotate(360deg);}
+        }
+
+        .convite img {
+            width: 70%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 30%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 4px solid #000000;
+            transition: transform 0.5s;
+        }
+
+        .convite img:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .convite h1 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .convite p {
+            font-size: 1rem;
+            color: #555;
+            margin: 5px 0;
+        }
+
+        .convite .info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 10px 0;
+            font-size: 0.95rem;
+            color: #2575fc;
+            font-weight: 600;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            margin-top: 15px;
+            display: inline-block;
+            width: 80%;
+            max-width: 250px;
+            background: #2575fc;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 15px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #6a11cb;
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            margin-top: 10px;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1ebe5d;
+        }
+
+        .btn i {
+            margin-right: 8px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 400px) {
+            .convite {
+                padding: 20px 15px;
+            }
+
+            .convite h1 {
+                font-size: 1.3rem;
+            }
+
+            .convite p {
+                font-size: 0.95rem;
+            }
+
+            .convite .info {
+                font-size: 0.9rem;
+            }
+
+            .btn {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="convite">
+        <img src="WIN_20250813_11_50_57_Pro.jpg" alt="Foto do Graduando">
+        <h1>Amelia Langa</h1>
+        <p>Convida você para sua</p>
+        <p><strong>Cerimônia de Graduação 🎓</strong></p>
+
+        <div class="info"><i class="fas fa-calendar-alt"></i> 13 de Setembro de 2025</div>
+        <div class="info"><i class="fas fa-map-marker-alt"></i> Auditório Central da Universidade</div>
+        <div class="info"><i class="fas fa-clock"></i> 16:00 Hrs</div>
+
+        <a href="https://maps.app.goo.gl/iPT9YCLQLQVAEtAh7" target="_blank" class="btn">
+            <i class="fas fa-location-dot"></i> Ver Localização
+        </a>
+
+        <!-- Botão para confirmar presença via WhatsApp -->
+        <a href="https://api.whatsapp.com/send?phone=258XXXXXXXXX&text=Olá!%20Confirmo%20minha%20presença%20na%20graduação%20do%20João!" 
+           target="_blank" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Confirmar Presença
+        </a>
+    </div>
+</body>
+</html>
+
+
